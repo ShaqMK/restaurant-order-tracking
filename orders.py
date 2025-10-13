@@ -38,9 +38,9 @@ if __name__ == "__main__":
 
     
     order1.update_status("PREPARING")
-    time.sleep(1)
+    time.sleep(5)
     order1.update_status("READY")
-    time.sleep(1)
+    time.sleep(5)
     order1.update_status("DELIVERED")
 
     # order1.update_status("BOGUS") 
