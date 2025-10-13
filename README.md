@@ -96,7 +96,3 @@ This transition demonstrates how **Jac** simplifies and enriches application log
 By moving from **Python’s object-oriented approach** to **Jac’s agent-based paradigm**, even simple systems like restaurant order tracking gain scalability, interactivity, and built-in intelligence ideal for real-time, multi-entity operations.
 
 ---
-
-**Author:** Shaq  
-**Theme:** Reimagining procedural Python logic as autonomous Jac workflows  
-**AI Model Used:** `gemini/gemini-2.0-flash`
