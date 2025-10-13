@@ -93,7 +93,7 @@ This transition demonstrates how **Jac** simplifies and enriches application log
 - Enabling **autonomous, intelligent agents** instead of rigid classes.  
 - Integrating AI reasoning directly within the logic layer.  
 
-By moving from **Python’s object-oriented approach** to **Jac’s agent-based paradigm**, even simple systems like restaurant order tracking gain scalability, interactivity, and built-in intelligence — ideal for real-time, multi-entity operations.
+By moving from **Python’s object-oriented approach** to **Jac’s agent-based paradigm**, even simple systems like restaurant order tracking gain scalability, interactivity, and built-in intelligence ideal for real-time, multi-entity operations.
 
 ---
 
