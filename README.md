@@ -1,4 +1,4 @@
-# 🍽️ Restaurant Order Tracking — Transition from Python to Jac
+# Restaurant Order Tracking — Transition from Python to Jac
 
 This project showcases the evolution of a **restaurant order tracking system** originally implemented in **Python**, and later refactored into **Jac**, a graph-based and AI-native programming language.  
 
@@ -6,7 +6,7 @@ The transition highlights how procedural logic can be reimagined as autonomous, 
 
 ---
 
-## 🧩 Original Concept (Python)
+## Original Concept (Python)
 The original Python implementation followed a **class-based approach**:
 - A single `RestaurantOrder` class managed each order.
 - Methods handled status updates, validation, and order history.
@@ -21,7 +21,7 @@ The original Python implementation followed a **class-based approach**:
 
 ---
 
-## ⚙️ Transition to Jac
+## Transition to Jac
 Jac reimagines the same order tracking logic using:
 - **Graph-based architecture** — each order stage (PLACED, PREPARING, READY, DELIVERED) becomes a **node**.
 - **Walkers (agents)** — autonomous entities that move through nodes, carrying contextual data such as item name and order ID.
@@ -30,7 +30,7 @@ Jac reimagines the same order tracking logic using:
 
 ---
 
-## 🔄 Conceptual Mapping: Python → Jac
+## Conceptual Mapping: Python → Jac
 
 | Concept | Python Implementation | Jac Implementation |
 |----------|----------------------|--------------------|
@@ -44,7 +44,7 @@ Jac reimagines the same order tracking logic using:
 
 ---
 
-## 🧠 Advantages of Jac Implementation
+## Advantages of Jac Implementation
 
 ### **1. Declarative Workflow**
 Order stages are connected as nodes, defining how an order naturally progresses through its lifecycle.  
@@ -65,7 +65,7 @@ Workflows can be visualized as graphs and easily extended to handle:
 
 ---
 
-## 🚀 Execution Flow Overview
+## Execution Flow Overview
 1. Define nodes representing each stage of an order: **PLACED → PREPARING → READY → DELIVERED**  
 2. Initialize walkers (agents) for each order.  
 3. Walkers traverse the graph autonomously, updating order stages and printing progress.  
@@ -74,7 +74,7 @@ Workflows can be visualized as graphs and easily extended to handle:
 
 ---
 
-## 📊 Summary of the Transition
+## Summary of the Transition
 
 | Aspect | Python | Jac |
 |---------|---------|-----|
@@ -87,7 +87,7 @@ Workflows can be visualized as graphs and easily extended to handle:
 
 ---
 
-## 🧾 Conclusion
+## Conclusion
 This transition demonstrates how **Jac** simplifies and enriches application logic by:
 - Abstracting procedural steps into connected workflows.  
 - Enabling **autonomous, intelligent agents** instead of rigid classes.  
